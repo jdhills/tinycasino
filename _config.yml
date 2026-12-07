@@ -1,0 +1,5 @@
+title: Tiny Casino
+description: A casino game about reading the odds, played with virtual coins only.
+theme: minima
+header_pages:
+  - privacy.md
